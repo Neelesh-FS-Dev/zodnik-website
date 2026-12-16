@@ -1,32 +1,26 @@
-# React + TypeScript + Vite
+# Zodnik website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Company website built with React, TypeScript, Vite and Tailwind CSS. It has pages for the home page, who we are, why work with us, contact, and a 404 page. The site data sits in one file.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19, TypeScript, Vite, Tailwind CSS v4
+- React Router, oxlint
+- Deployed on Vercel (vercel.json)
 
-## React Compiler
+## Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```
+src/pages/      Home, WhoWeAre, WhyWorkWithUs, ContactUs, NotFound
+src/components/ Layout, Navbar, Footer, ContactForm, CTA and cards
+src/data/site.ts  Site content (edit here)
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Run it
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run lint
+```
